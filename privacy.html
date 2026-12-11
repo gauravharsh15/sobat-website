@@ -54,7 +54,7 @@
     <p>To run the matching and safety features described below, we collect:</p>
     <ul>
       <li>Your phone number and, unless you signed up with WhatsApp (then it’s optional), your email address. You can sign in with a code we send on WhatsApp, and to start or join rides your mobile number is verified the same way.</li>
-      <li>Your first and last name, profile photo, date of birth and gender. Riders you share a ride with see your first name, photo and an age range worked out from your date of birth. They never see your last name, date of birth, phone number or email.</li>
+      <li>Your first and last name, profile photo, gender and, when you first start or join a ride, your date of birth. Riders you share a ride with see your first name, photo and an age range worked out from your date of birth. They never see your last name, date of birth, phone number or email.</li>
       <li>A coarse profession category, if you choose to add one, and how you heard about Sobat, if you answer that question when you sign up.</li>
       <li>Pickup and drop points for rides you start or join, and your device location when you use “current location” or look for rides from your area.</li>
       <li>The routes people search, kept only as counts per area of about 1 km. To count each signed-in rider once a week per route, we keep a scrambled marker of the rider and the route for 7 days, then delete it.</li>
@@ -64,6 +64,9 @@
       <li>Routes you ask us to watch (“Tell me when someone’s going this way”): the pickup and drop points and the time of day, until the alert ends after 14 days or you stop it.</li>
       <li>If you verify your identity: the result from our licensed verification provider (pass or fail only). We never store your ID number or a copy of your ID document.</li>
       <li>Messages you send in a ride’s chat, ratings you give or receive, and reports you file.</li>
+      <li>If you add your UPI ID to a ride, so the others can pay you their share: the ID, which the other riders in that ride see. It’s removed when you leave the ride, and a week after the ride. A UPI ID made from your mobile number shows that number.</li>
+      <li>If you verify a work or college email: a scrambled fingerprint of the address (so one address can’t be used on two accounts) and its domain, never the address itself, which we keep only until the code is sent. Your co-riders see only “Work email verified” or “College email verified”.</li>
+      <li>Updates about your rides (someone joined or asked to join, a reminder before you leave, nobody has joined yet, a ride on a route you’re watching) are sent on WhatsApp to your verified mobile when we can’t reach you by notification. You can turn this off under You → Ride updates on WhatsApp. We keep a note of each update sent for 35 days, so none goes twice.</li>
       <li>Which version of our Terms you accepted when you finished signing up, and when.</li>
       <li>A push-notification token (phone apps) or your browser’s notification address (web app), if you allow notifications.</li>
       <li>Whether you want Sobat’s news by email (the switch at sign-up). You can unsubscribe at any time, in one click, from any of our emails.</li>
@@ -93,7 +96,7 @@
     <p>If you allow notifications on your phone or in your browser, we send them about your rides and your account, such as: someone joined your ride or asked to join, a new message in your ride’s chat, a co-rider is at the meeting point, a reminder before you leave, a ride on a route you asked us to watch, and a prompt to rate your co-riders. From time to time we also send a short note from Sobat itself, such as news about the app, a seasonal greeting or a nudge to share a ride. To stop notifications, turn them off for Sobat in your phone’s or browser’s settings.</p>
 
     <h2>Who we share it with</h2>
-    <p>We use a few service providers to run the app, each processing only what it needs: Supabase (our database, sign-in and live updates), WhatsApp from Meta (sending verification codes), Google (Google sign-in and place search), your phone’s own maps service from Apple or Google (to name a point you drop on the map), OpenStreetMap (maps in the web app), Cloudflare (a bot check on our website’s forms and web sign-in), Expo (push notifications on phones), your browser’s push service (notifications in the web app), GitHub (hosting this website), and, once available, our identity verification provider. None of them may use your data for their own purposes.</p>
+    <p>We use a few service providers to run the app, each processing only what it needs: Supabase (our database, sign-in and live updates), WhatsApp from Meta (sending verification codes and updates about your rides), Google (Google sign-in and place search), your phone’s own maps service from Apple or Google (to name a point you drop on the map), OpenStreetMap (maps in the web app), Cloudflare (a bot check on our website’s forms and web sign-in), Expo (push notifications on phones), your browser’s push service (notifications in the web app), GitHub (hosting this website), and, once available, our identity verification provider. None of them may use your data for their own purposes.</p>
 
     <h2>How long we keep it</h2>
     <ul>
