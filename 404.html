@@ -24,9 +24,9 @@
       location.replace('/app/?p=' + encodeURIComponent(location.pathname + location.search + location.hash));
     }
     // Ride invites shared from the app (getsobat.in/r/<ride id>) open that
-    // ride's invite screen in the web app.
+    // ride's invite screen in the web app, keeping a ?src= tag (src=share).
     else if (/^\/r\/[0-9a-f-]{36}\/?$/i.test(location.pathname)) {
-      location.replace('/app/?p=' + encodeURIComponent('/app' + location.pathname.replace(/\/$/, '')));
+      location.replace('/app/?p=' + encodeURIComponent('/app' + location.pathname.replace(/\/$/, '') + location.search));
     }
   </script>
 </head>
